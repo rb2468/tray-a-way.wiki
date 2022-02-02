@@ -1,5 +1,3 @@
-_Welcome to the tray-a-way wiki!_
-
 ***
 
 **For each weekly team meeting, do the following:**
