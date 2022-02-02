@@ -1,5 +1,3 @@
-***
-
 **For each weekly team meeting, do the following:**
 1. As a team, discuss each item in the In Progress view, and decide whether to:
 * a. close it (which automatically moves it to In Review)
@@ -16,3 +14,4 @@ After a team member reviews each assigned Review item and adds their comments to
 * c. decide which tasks from the Todo board are a priority (you might also check the Milestone view to help you decide!) Change these tasks' status to In Progress, and assign them to a team members to work on this week. The typical expectations is for team members to work about 5 hours per week outside of class time on project work.
 
 4. Finally, each team member will complete the peer evaluation form.
+[Weekly Team Eval Form](https://docs.google.com/forms/d/e/1FAIpQLSc8EQmJXFGso8EhDJ37y0yKKqHq8g1CHKpIUgTt912gJ__czQ/formResponse)
