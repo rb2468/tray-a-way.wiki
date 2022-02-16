@@ -12,8 +12,10 @@ Rachel:
 * Changed github account username, so Ben and Esther have to redo the github repository (issue: [#15](https://github.com/rb2468/tray-a-way/issues/15))
 * Finished research on Piezo Buzzer (issue: [#26](https://github.com/rb2468/tray-a-way/issues/26))
 * Made new issue about bridge circuits (issue: [#49](https://github.com/rb2468/tray-a-way/issues/49))
-* Made a new issue to play the midi tones (issue: [#55](https://github.com/rb2468/tray-a-way/issues/55)) (~45 minutes for "turn piezo on", "turn piezo off", then each song is about 30 minutes)
-* Piezo circuit comparison   (issue: [#27](https://github.com/rb2468/tray-a-way/issues/27)) (~ 1 hour)
+Need to do:
+* Finish Check Part Liveliness Check (issue: [#23](https://github.com/rb2468/tray-a-way/issues/23)) (1 hour)
+* Fill in Stud Functions (issue: [#56](https://github.com/rb2468/tray-a-way/issues/56)) (2 hours)
+* Explain parts in more depth (issue: [#56](https://github.com/rb2468/tray-a-way/issues/57)) (2 hours)
 
 Esther:
 * Wrote background section of the final report (issue: [#13](https://github.com/rb2468/tray-a-way/issues/13))
