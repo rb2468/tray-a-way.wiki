@@ -2,6 +2,7 @@
 ***
 Ben: 
 * Researched load cells and amps, how they work, input & output, how to connect them, etc. (issue: [#29](https://github.com/rb2468/tray-a-way/issues/29))
+* Background information for Load cells is completed (issue: [#28](https://github.com/rb2468/tray-a-way/issues/28))
 
 Rachel: 
 * Started the setup.py but needs to be edited (issue: [#15](https://github.com/rb2468/tray-a-way/issues/15)) (commit: [6d4a987](https://github.com/rb2468/tray-a-way/commit/6d4a987a2e70494668fac697ffe26102bc38f290))
@@ -12,6 +13,6 @@ Rachel:
 
 Esther:
 * Wrote background section of the final report (issue: [#13](https://github.com/rb2468/tray-a-way/issues/13))
-* Created a new Issue to finish up the ethical & professional responsibilities
+* Created a new Issue to finish up the ethical & professional responsibilities (issue: [#50](https://github.com/rb2468/tray-a-way/issues/50))
 * Researched PN532 RFID/NFC module (issue: [#46](https://github.com/rb2468/tray-a-way/issues/46))
 * Ben & Esther have to reclone our Pi (issue: [#48](https://github.com/rb2468/tray-a-way/issues/48))
