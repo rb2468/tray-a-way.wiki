@@ -6,7 +6,7 @@ Ben:
 Rachel: 
 * Started the setup.py but needs to be edited (commit: [#15](https://github.com/rb2468/tray-a-way/issues/15))
 * Made a new issue called "Finalize Setup" (commit: [#47](https://github.com/rb2468/tray-a-way/issues/47))
-* Changed github account password, so Ben and Esther have to redo the github repository (commit: [#15](https://github.com/rb2468/tray-a-way/issues/15))
+* Changed github account username, so Ben and Esther have to redo the github repository (commit: [#15](https://github.com/rb2468/tray-a-way/issues/15))
 
 Esther:
 * Wrote background section of the final report (commit: [#13](https://github.com/rb2468/tray-a-way/issues/13))
