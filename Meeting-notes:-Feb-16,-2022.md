@@ -15,4 +15,5 @@ Esther:
 * Wrote background section of the final report (issue: [#13](https://github.com/rb2468/tray-a-way/issues/13))
 * Created a new Issue to finish up the ethical & professional responsibilities (issue: [#50](https://github.com/rb2468/tray-a-way/issues/50))
 * Researched PN532 RFID/NFC module (issue: [#46](https://github.com/rb2468/tray-a-way/issues/46))
+* Made a new Issue to research the address of the NFC module since it doesn't show in the datasheet (issue: [#51](https://github.com/rb2468/tray-a-way/issues/51))
 * Ben & Esther have to reclone our Pi (issue: [#48](https://github.com/rb2468/tray-a-way/issues/48))
