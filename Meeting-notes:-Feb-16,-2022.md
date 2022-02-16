@@ -3,6 +3,7 @@
 Ben: 
 * Researched load cells and amps, how they work, input & output, how to connect them, etc. (issue: [#29](https://github.com/rb2468/tray-a-way/issues/29))
 * Background information for Load cells is completed (issue: [#28](https://github.com/rb2468/tray-a-way/issues/28))
+* Made a new issue about how to read values with load cells & amp (issue: [#53](https://github.com/rb2468/tray-a-way/issues/53)) (issue: [#54](https://github.com/rb2468/tray-a-way/issues/54))
 
 Rachel: 
 * Started the setup.py but needs to be edited (issue: [#15](https://github.com/rb2468/tray-a-way/issues/15)) (commit: [6d4a987](https://github.com/rb2468/tray-a-way/commit/6d4a987a2e70494668fac697ffe26102bc38f290))
