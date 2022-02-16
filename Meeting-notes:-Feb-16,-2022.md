@@ -3,7 +3,8 @@
 Ben: 
 * Researched load cells and amps, how they work, input & output, how to connect them, etc. (issue: [#29](https://github.com/rb2468/tray-a-way/issues/29))
 * Background information for Load cells is completed (issue: [#28](https://github.com/rb2468/tray-a-way/issues/28))
-* Made a new issue about how to read values with load cells & amp (issue: [#53](https://github.com/rb2468/tray-a-way/issues/53)) (issue: [#54](https://github.com/rb2468/tray-a-way/issues/54))
+* Made a new issue about how to read values with load cells & amp (issue: [#53](https://github.com/rb2468/tray-a-way/issues/53)) (issue: [#54](https://github.com/rb2468/tray-a-way/issues/54)) 
+* (2 hours)
 
 Rachel: 
 * Started the setup.py but needs to be edited (issue: [#15](https://github.com/rb2468/tray-a-way/issues/15)) (commit: [6d4a987](https://github.com/rb2468/tray-a-way/commit/6d4a987a2e70494668fac697ffe26102bc38f290))
@@ -11,7 +12,8 @@ Rachel:
 * Changed github account username, so Ben and Esther have to redo the github repository (issue: [#15](https://github.com/rb2468/tray-a-way/issues/15))
 * Finished research on Piezo Buzzer (issue: [#26](https://github.com/rb2468/tray-a-way/issues/26))
 * Made new issue about bridge circuits (issue: [#49](https://github.com/rb2468/tray-a-way/issues/49))
-* Made a new issue to play the midi tones (issue: [#55](https://github.com/rb2468/tray-a-way/issues/55))
+* Made a new issue to play the midi tones (issue: [#55](https://github.com/rb2468/tray-a-way/issues/55)) (~45 minutes for "turn piezo on", "turn piezo off", then each song is about 30 minutes)
+* Piezo circuit comparison   (issue: [#27](https://github.com/rb2468/tray-a-way/issues/27)) (~ 1 hour)
 
 Esther:
 * Wrote background section of the final report (issue: [#13](https://github.com/rb2468/tray-a-way/issues/13))
