@@ -11,6 +11,7 @@ Rachel:
 * Changed github account username, so Ben and Esther have to redo the github repository (issue: [#15](https://github.com/rb2468/tray-a-way/issues/15))
 * Finished research on Piezo Buzzer (issue: [#26](https://github.com/rb2468/tray-a-way/issues/26))
 * Made new issue about bridge circuits (issue: [#49](https://github.com/rb2468/tray-a-way/issues/49))
+* Made a new issue to play the midi tones (issue: [#55](https://github.com/rb2468/tray-a-way/issues/55))
 
 Esther:
 * Wrote background section of the final report (issue: [#13](https://github.com/rb2468/tray-a-way/issues/13))
@@ -18,3 +19,4 @@ Esther:
 * Researched PN532 RFID/NFC module (issue: [#46](https://github.com/rb2468/tray-a-way/issues/46))
 * Made a new Issue to research the address of the NFC module since it doesn't show in the datasheet (issue: [#51](https://github.com/rb2468/tray-a-way/issues/51))
 * Ben & Esther have to reclone our Pi (issue: [#48](https://github.com/rb2468/tray-a-way/issues/48))
+* In charge of screenshotting the weekly task board and adding it to the shared google doc file
