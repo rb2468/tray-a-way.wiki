@@ -4,9 +4,11 @@ Ben:
 * Researched load cells and amps, how they work, input & output, how to connect them, etc. (issue: [#29](https://github.com/rb2468/tray-a-way/issues/29))
 
 Rachel: 
-* Started the setup.py but needs to be edited (issue: [#15](https://github.com/rb2468/tray-a-way/issues/15)) (commit: https://github.com/rb2468/tray-a-way/commit/6d4a987a2e70494668fac697ffe26102bc38f290)
+* Started the setup.py but needs to be edited (issue: [#15](https://github.com/rb2468/tray-a-way/issues/15)) (commit: [6d4a987] (https://github.com/rb2468/tray-a-way/commit/6d4a987a2e70494668fac697ffe26102bc38f290))
 * Made a new issue called "Finalize Setup" (issue: [#47](https://github.com/rb2468/tray-a-way/issues/47))
 * Changed github account username, so Ben and Esther have to redo the github repository (issue: [#15](https://github.com/rb2468/tray-a-way/issues/15))
+* Finished research on Piezo Buzzer (issue: [#26](https://github.com/rb2468/tray-a-way/issues/26))
+* Made new issue about bridge circuits (issue: [#49](https://github.com/rb2468/tray-a-way/issues/49))
 
 Esther:
 * Wrote background section of the final report (issue: [#13](https://github.com/rb2468/tray-a-way/issues/13))
