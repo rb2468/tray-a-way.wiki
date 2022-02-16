@@ -9,7 +9,7 @@ Rachel:
 * Changed github account password, so Ben and Esther have to redo the github repository (commit: [#15](https://github.com/rb2468/tray-a-way/issues/15))
 
 Esther:
-* Wrote background section of the final report (commit: [#13](https://github.com/rb2468/tray-a-way/issues/13)
+* Wrote background section of the final report (commit: [#13](https://github.com/rb2468/tray-a-way/issues/13))
 * Created a new Issue to finish up the ethical & professional responsibilities
-* Researched PN532 RFID/NFC module (commit: [#46](https://github.com/rb2468/tray-a-way/issues/46)
-* Ben & Esther have to reclone our Pi (commit: [#48](https://github.com/rb2468/tray-a-way/issues/48)
+* Researched PN532 RFID/NFC module (commit: [#46](https://github.com/rb2468/tray-a-way/issues/46))
+* Ben & Esther have to reclone our Pi (commit: [#48](https://github.com/rb2468/tray-a-way/issues/48))
