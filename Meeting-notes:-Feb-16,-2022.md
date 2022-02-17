@@ -6,6 +6,13 @@ Ben:
 * Made a new issue about how to read values with load cells & amp (issue: [#53](https://github.com/rb2468/tray-a-way/issues/53)) (issue: [#54](https://github.com/rb2468/tray-a-way/issues/54)) 
 * (2 hours)
 
+Need to do:
+* Reclone the github to the Pi (issue: [#48](https://github.com/rb2468/tray-a-way/issues/48)) ~ 20 min
+* Write up stub functions (issue: [#17](https://github.com/rb2468/tray-a-way/issues/17)) ~ 30 min
+* Figure out how to connect load cells and amp together and function properly (issue: [#52](https://github.com/rb2468/tray-a-way/issues/52)) ~ 1.5 hr 
+* Get the load cells and amp to display measurements (issue: [#53](https://github.com/rb2468/tray-a-way/issues/53)) ~ 2 hr
+* Read the response curve produced by the load cell measurements (issue: [#54](https://github.com/rb2468/tray-a-way/issues/54)) ~ 30 min
+
 Rachel: 
 * Started the setup.py but needs to be edited (issue: [#15](https://github.com/rb2468/tray-a-way/issues/15)) (commit: [6d4a987](https://github.com/rb2468/tray-a-way/commit/6d4a987a2e70494668fac697ffe26102bc38f290))
 * Made a new issue called "Finalize Setup" (issue: [#47](https://github.com/rb2468/tray-a-way/issues/47))
