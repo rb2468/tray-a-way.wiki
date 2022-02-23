@@ -10,14 +10,14 @@ Next Week (Ben):
 * Fill in stub functions
 
 Rachel:
-* Liveliness test
-* Instructions for the liveliness test
-* Filled in stub functions
-* Made the buzzer play midi notes (made it play harry potter & uploaded a video)
-* Added a library to the setup.py file since she needed the PiGPIO library
+* Liveliness test [#23](https://github.com/rb2468/tray-a-way/issues/23)
+* Instructions for the liveliness test [#23, final comment](https://github.com/rb2468/tray-a-way/issues/23#issuecomment-1048419025)
+* Filled in stub functions [commit 28cafab](https://github.com/rb2468/tray-a-way/commit/28cafabea7840e16ab65d28bf815d8a2fcbdc51f)
+* Made the buzzer play midi notes (made it play harry potter & uploaded a video) [#56, final comment](https://github.com/rb2468/tray-a-way/issues/56#issuecomment-1048423588)
+* Added a library to the setup.py file since she needed the PiGPIO library [commit 199fba4](https://github.com/rb2468/tray-a-way/commit/199fba49a136cb3c89a8290e721e68de43ce7b8d)
 
 Next Week (Rachel):
-* Finish the report
+* Finish the report [#57](https://github.com/rb2468/tray-a-way/issues/57), [#59](https://github.com/rb2468/tray-a-way/issues/59), [#18](https://github.com/rb2468/tray-a-way/issues/18)
 
 Esther:
 * Made stub functions
