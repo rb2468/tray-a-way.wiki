@@ -6,6 +6,7 @@ Ben:
 * Wrote a few stub functions (blank ones)
 
 Next Week (Ben):
+* Add error handling to demo.py
 * Finish the report [#20](https://github.com/rb2468/tray-a-way/issues/20)
 * Fill in stub functions [#17](https://github.com/rb2468/tray-a-way/issues/17)
 * Set up 4 loads cells and calibrate measurements [#53](https://github.com/rb2468/tray-a-way/issues/53)
@@ -21,6 +22,7 @@ Rachel:
 
 Next Week (Rachel):
 * Finish the report [#57](https://github.com/rb2468/tray-a-way/issues/57), [#59](https://github.com/rb2468/tray-a-way/issues/59), [#18](https://github.com/rb2468/tray-a-way/issues/18)
+* Add error handling to demo.py
 
 Esther:
 * Made stub functions [#17](https://github.com/rb2468/tray-a-way/issues/17)
@@ -30,6 +32,7 @@ Esther:
 * Downloaded libnfc to pi because I needed it for using the PN532 [#46](https://github.com/rb2468/tray-a-way/issues/46)
 
 Next Week (Esther):
+* Add error handling to demo.py
 * Finish the report [#46](https://github.com/rb2468/tray-a-way/issues/46)
 * Fill in stub functions [#17](https://github.com/rb2468/tray-a-way/issues/17)
 * Finalize setup.py [#47](https://github.com/rb2468/tray-a-way/issues/47)
