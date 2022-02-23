@@ -38,3 +38,4 @@ Next Week (Esther):
 * Finalize setup.py [#47](https://github.com/rb2468/tray-a-way/issues/47)
 * Get the NFC module to read the tag [#58](https://github.com/rb2468/tray-a-way/issues/58), [#24](https://github.com/rb2468/tray-a-way/issues/24), [#19](https://github.com/rb2468/tray-a-way/issues/19) (All these Issues refer to the same thing)
 * Write background section [#50](https://github.com/rb2468/tray-a-way/issues/50)
+* Add error handling to demo.py
