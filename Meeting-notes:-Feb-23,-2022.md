@@ -25,7 +25,7 @@ Next Week (Rachel):
 Esther:
 * Made stub functions [#17](https://github.com/rb2468/tray-a-way/issues/17)
 * Recloned github because of a password change [#48](https://github.com/rb2468/tray-a-way/issues/48)
-* Connected NFC module to Pi
+* Connected NFC module to Pi [#46](https://github.com/rb2468/tray-a-way/issues/46)
 * Got the address of the NFC module from the Pi (uploaded a picture of the terminal) [#51](https://github.com/rb2468/tray-a-way/issues/51)
 * Downloaded libnfc to pi because I needed it for using the PN532 [#46](https://github.com/rb2468/tray-a-way/issues/46)
 
