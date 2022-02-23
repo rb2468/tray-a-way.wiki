@@ -6,8 +6,11 @@ Ben:
 * Wrote a few stub functions (blank ones)
 
 Next Week (Ben):
-* Finish the report
-* Fill in stub functions
+* Finish the report [#20](https://github.com/rb2468/tray-a-way/issues/20)
+* Fill in stub functions [#17](https://github.com/rb2468/tray-a-way/issues/17)
+* Set up 4 loads cells and calibrate measurements [#53](https://github.com/rb2468/tray-a-way/issues/53)
+* Finish setup.py [#47](https://github.com/rb2468/tray-a-way/issues/47)
+* Complete Part Liveliness for Load Cell [#25](https://github.com/rb2468/tray-a-way/issues/25)
 
 Rachel:
 * Liveliness test [#23](https://github.com/rb2468/tray-a-way/issues/23)
