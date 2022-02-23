@@ -23,13 +23,15 @@ Next Week (Rachel):
 * Finish the report [#57](https://github.com/rb2468/tray-a-way/issues/57), [#59](https://github.com/rb2468/tray-a-way/issues/59), [#18](https://github.com/rb2468/tray-a-way/issues/18)
 
 Esther:
-* Made stub functions
+* Made stub functions [#17](https://github.com/rb2468/tray-a-way/issues/17)
 * Recloned github because of a password change [#48](https://github.com/rb2468/tray-a-way/issues/48)
 * Connected NFC module to Pi
-* Got the address of the NFC module from the Pi (uploaded a picture of the terminal)
-* Downloaded libnfc to pi because I needed it for using the PN532
+* Got the address of the NFC module from the Pi (uploaded a picture of the terminal) [#51](https://github.com/rb2468/tray-a-way/issues/51)
+* Downloaded libnfc to pi because I needed it for using the PN532 [#46](https://github.com/rb2468/tray-a-way/issues/46)
 
 Next Week (Esther):
-* Finish the report
-* Fill in stub functions
-* Get the NFC module to read the tag
+* Finish the report [#46](https://github.com/rb2468/tray-a-way/issues/46)
+* Fill in stub functions [#17](https://github.com/rb2468/tray-a-way/issues/17)
+* Finalize setup.py [#47](https://github.com/rb2468/tray-a-way/issues/47)
+* Get the NFC module to read the tag [#58](https://github.com/rb2468/tray-a-way/issues/58), [#24](https://github.com/rb2468/tray-a-way/issues/24), [#19](https://github.com/rb2468/tray-a-way/issues/19) (All these Issues refer to the same thing)
+* Write background section [#50](https://github.com/rb2468/tray-a-way/issues/50)
