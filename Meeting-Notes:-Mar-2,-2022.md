@@ -10,10 +10,14 @@
 ***
 # Esther
 ## Done:
-*
+* Checked if the NFC module worked for reading the tag [#24](https://github.com/rb2468/tray-a-way/issues/24), [#58](https://github.com/rb2468/tray-a-way/issues/58)
+* Filled in stub functions for the NFC [#19](https://github.com/rb2468/tray-a-way/issues/19)
+* Filled in demo.py and tray.py for the NFC
+* Finalized setup.py for the NFC module [#47](https://github.com/rb2468/tray-a-way/issues/47)
+* Tested out the NFC by creating a python test file that scans for a tag and outputs whether the read was a success or not [#61](https://github.com/rb2468/tray-a-way/issues/61)
 
 ## Next Week:
-*
+* Complete the individual assignment for Wire framing (check the whiteboard picture)
 
 ***
 # Rachel
