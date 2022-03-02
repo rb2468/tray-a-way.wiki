@@ -1,6 +1,8 @@
 # Ben
 ## Done:
-* 
+* Properly connected Load Cell and Amp [#53](https://github.com/rb2468/tray-a-way/issues/53)
+* Retrieved output from the load cell and was able to display weight mesaurement. [#53](https://github.com/rb2468/tray-a-way/issues/53)
+* Completed Liveliness for Load Cells & Amp [#25](https://github.com/rb2468/tray-a-way/issues/25)
 
 ## Next Week:
 *
