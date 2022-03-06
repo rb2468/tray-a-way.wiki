@@ -22,6 +22,9 @@
 
 ## Next Week:
 * Complete the individual assignment for Wire framing (check the whiteboard picture)
+* Compile user research for personas
+* Create affinity map 
+* Create personas 
 
 ***
 # Rachel
