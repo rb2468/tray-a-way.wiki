@@ -27,7 +27,7 @@
 ## Next Week:
 * Write parts section of report [#14](https://github.com/rb2468/tray-a-way/issues/14)
 * Write background section of report [#50](https://github.com/rb2468/tray-a-way/issues/50)
-
+* Research interrupts for NFC module
 
 ***
 # Rachel
@@ -39,3 +39,4 @@
 
 ## Next Week:
 * Write parts section of report [#14](https://github.com/rb2468/tray-a-way/issues/14)
+* Edit tray.py for conventions
