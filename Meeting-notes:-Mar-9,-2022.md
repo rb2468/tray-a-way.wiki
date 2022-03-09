@@ -7,7 +7,10 @@
 * Worked on affinity map [#63](https://github.com/rb2468/tray-a-way/issues/63)
 
 ## Next Week:
-*
+* Write parts section of report [#14](https://github.com/rb2468/tray-a-way/issues/14)
+* Finalize setup.py [#47](https://github.com/rb2468/tray-a-way/issues/47)
+* Write stub functions [#17](https://github.com/rb2468/tray-a-way/issues/17)
+* Write error handling 
 
 ## Notes:
 * Pending because we need new Load cells: Fill in stub functions for load cell [#20](https://github.com/rb2468/tray-a-way/issues/20)
@@ -22,7 +25,9 @@
 * Worked on affinity map [#63](https://github.com/rb2468/tray-a-way/issues/63)
 
 ## Next Week:
-* 
+* Write parts section of report [#14](https://github.com/rb2468/tray-a-way/issues/14)
+* Write background section of report [#50](https://github.com/rb2468/tray-a-way/issues/50)
+
 
 ***
 # Rachel
@@ -33,4 +38,4 @@
 * Worked on affinity map [#63](https://github.com/rb2468/tray-a-way/issues/63)
 
 ## Next Week:
-* 
+* Write parts section of report [#14](https://github.com/rb2468/tray-a-way/issues/14)
