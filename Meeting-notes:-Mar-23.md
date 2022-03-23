@@ -1,6 +1,7 @@
 # Ben
 ## Done:
 * Finished wireframe for browser based UI [#66](https://github.com/rb2468/tray-a-way/issues/66)
+* Review Design wrt basic UX Principles [#60](https://github.com/rb2468/tray-a-way/issues/60)
 
 ## Next Week:
 * Write parts section of report [#14](https://github.com/rb2468/tray-a-way/issues/14)
@@ -32,3 +33,4 @@
 
 ## Next Week:
 * Write parts section of report [#14](https://github.com/rb2468/tray-a-way/issues/14)
+* Haptic feedback test for feedback (Vibration Motor)
