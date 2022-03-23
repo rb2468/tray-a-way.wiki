@@ -24,6 +24,7 @@
 * Write parts section of report [#14](https://github.com/rb2468/tray-a-way/issues/14)
 * Write background section of report [#50](https://github.com/rb2468/tray-a-way/issues/50)
 * Research interrupts for NFC module
+* Wireframe for physical UI [#67](https://github.com/rb2468/tray-a-way/issues/67)
 
 ***
 # Rachel
@@ -34,3 +35,4 @@
 ## Next Week:
 * Write parts section of report [#14](https://github.com/rb2468/tray-a-way/issues/14)
 * Haptic feedback test for feedback (Vibration Motor)
+* Wireframe for physical UI [#67](https://github.com/rb2468/tray-a-way/issues/67)
