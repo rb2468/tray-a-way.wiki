@@ -8,6 +8,7 @@
 ## Next Week:
 * Finish Bootstrap assignment
 * Finish Flask app
+* Work on Pitch video for competition
 
 * Finish stub functions [#17](https://github.com/rb2468/tray-a-way/issues/17), [#20](https://github.com/rb2468/tray-a-way/issues/20)
 * Edit tray.py for conventions [#73](https://github.com/rb2468/tray-a-way/issues/73)
@@ -24,9 +25,9 @@
 ## Next Week:
 * Finish Bootstrap assignment
 * Finish Flask app
+* Work on Pitch video for competition
 
 * Write parts section of report [#14](https://github.com/rb2468/tray-a-way/issues/14)
-* Write background section of report [#50](https://github.com/rb2468/tray-a-way/issues/50)
 * Research interrupts for NFC module
 
 ***
@@ -39,5 +40,6 @@
 ## Next Week:
 * Finish Bootstrap assignment
 * Finish Flask app
+* Work on Pitch video for competition
 
 * Write parts section of report [#14](https://github.com/rb2468/tray-a-way/issues/14)
