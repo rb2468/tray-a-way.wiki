@@ -1,6 +1,6 @@
 # Ben
-## Done:
-
+## Notes:
+* Has covid and was recovering (get better soon!)
 
 ## Next Week:
 * Finish Bootstrap assignment (extended for competition submission)
