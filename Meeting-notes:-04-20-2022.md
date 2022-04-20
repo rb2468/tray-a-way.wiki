@@ -1,0 +1,36 @@
+# Ben
+## Done:
+
+
+## Next Week:
+* Finish Bootstrap assignment (extended for competition submission)
+* Finish Flask app (extended for competition submission)
+
+* Finish stub functions [#17](https://github.com/rb2468/tray-a-way/issues/17), [#20](https://github.com/rb2468/tray-a-way/issues/20)
+* Edit tray.py for conventions [#73](https://github.com/rb2468/tray-a-way/issues/73)
+* Write error handling 
+
+***
+# Esther
+## Done:
+* Worked on building the physical tray 
+* Worked on pitch video for the competition
+
+## Next Week:
+* Finish Bootstrap assignment (extended for competition submission)
+* Finish Flask app (extended for competition submission)
+
+* Write parts section of report [#14](https://github.com/rb2468/tray-a-way/issues/14)
+* Research interrupts for NFC module
+
+***
+# Rachel
+## Done:
+* Worked on building the physical tray 
+* Worked on pitch video for the competition
+
+## Next Week:
+* Finish Bootstrap assignment (extended for competition submission)
+* Finish Flask app (extended for competition submission)
+
+* Write parts section of report [#14](https://github.com/rb2468/tray-a-way/issues/14)
