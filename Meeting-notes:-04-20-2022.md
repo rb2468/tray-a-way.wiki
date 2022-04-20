@@ -13,8 +13,8 @@
 ***
 # Esther
 ## Done:
-* Worked on building the physical tray 
-* Worked on pitch video for the competition
+* Worked on building the physical tray [#74](https://github.com/rb2468/tray-a-way/issues/74)
+* Worked on pitch video for the competition [#44](https://github.com/rb2468/tray-a-way/issues/44)
 
 ## Next Week:
 * Finish Bootstrap assignment (extended for competition submission)
@@ -26,8 +26,8 @@
 ***
 # Rachel
 ## Done:
-* Worked on building the physical tray 
-* Worked on pitch video for the competition
+* Worked on building the physical tray [#74](https://github.com/rb2468/tray-a-way/issues/74)
+* Worked on pitch video for the competition [#44](https://github.com/rb2468/tray-a-way/issues/44)
 
 ## Next Week:
 * Finish Bootstrap assignment (extended for competition submission)
