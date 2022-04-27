@@ -3,7 +3,7 @@
 * Finished and submitted the pitch video for the competition [#44](https://github.com/rb2468/tray-a-way/issues/44)
 * Finished Bootstrap assignment (extended for competition submission)
 * Finished Flask app (extended for competition submission)
-* Finalized parts report for new load cells [#14] (https://github.com/rb2468/tray-a-way/issues/14)
+* Finalized parts report for new load cells [#14](https://github.com/rb2468/tray-a-way/issues/14)
 
 ## Next Week:
 * Set up functions at start up [#71] (https://github.com/rb2468/tray-a-way/issues/71)
