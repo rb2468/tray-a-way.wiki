@@ -25,7 +25,7 @@
 ***
 # Rachel
 ## Done:
-* Started the app.py for project [#72] (https://github.com/rb2468/tray-a-way/issues/72) 
+* Worked on the app.py for project [#72] (https://github.com/rb2468/tray-a-way/issues/72) 
 * Finished sanding down the false bottom to fit in the tray
 * Fixed the LED
 
