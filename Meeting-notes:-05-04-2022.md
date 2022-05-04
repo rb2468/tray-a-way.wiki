@@ -3,6 +3,8 @@
 * Worked on the load cells (single version)
 * Finished sanding down the false bottom to fit in the tray
 * Worked on the app.py [#72] (https://github.com/rb2468/tray-a-way/issues/72)
+* Finished the stub functions [#17] (https://github.com/rb2468/tray-a-way/issues/17)
+* Did error handling for the load cells 
 
 ## Next Week:
 * Flask for our project
