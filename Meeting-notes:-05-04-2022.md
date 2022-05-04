@@ -5,6 +5,7 @@
 * Worked on the app.py [#72] (https://github.com/rb2468/tray-a-way/issues/72)
 * Finished the stub functions [#17] (https://github.com/rb2468/tray-a-way/issues/17)
 * Did error handling for the load cells 
+* Fixed the LED
 
 ## Next Week:
 * Flask for our project
@@ -15,6 +16,7 @@
 ## Done:
 * Started the app.py for the project [#72] (https://github.com/rb2468/tray-a-way/issues/72) 
 * Finished sanding down the false bottom to fit in the tray
+* Fixed the LED
 
 ## Next Week:
 * Flask & Bootstrap of our project
@@ -25,6 +27,7 @@
 ## Done:
 * Started the app.py for project [#72] (https://github.com/rb2468/tray-a-way/issues/72) 
 * Finished sanding down the false bottom to fit in the tray
+* Fixed the LED
 
 ## Next Week:
 * Flask & Bootstrap of our project
