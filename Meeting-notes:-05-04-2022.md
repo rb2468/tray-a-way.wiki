@@ -16,7 +16,7 @@
 ## Done:
 * Started the app.py for the project [#72] (https://github.com/rb2468/tray-a-way/issues/72) 
 * Finished sanding down the false bottom to fit in the tray
-* Fixed the LED
+* Fixed the LED, coded the LED functions in tray.py
 
 ## Next Week:
 * Flask & Bootstrap of our project
